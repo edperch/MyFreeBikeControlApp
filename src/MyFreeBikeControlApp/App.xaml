@@ -1,0 +1,11 @@
+<Application x:Class="MyFreeBikeControlApp.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             ShutdownMode="OnExplicitShutdown">
+    <!--
+        No StartupUri: the app launches hidden and lives in the tray (US-301).
+        ShutdownMode=OnExplicitShutdown keeps the process alive when the config
+        window is closed; only the tray "Exit" command shuts it down.
+    -->
+    <Application.Resources />
+</Application>

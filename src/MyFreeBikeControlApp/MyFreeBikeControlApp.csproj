@@ -1,0 +1,64 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!--
+      Pinned to a Windows 10 SDK version so the in-box Windows.Gaming.Input WinRT
+      projection (RawGameController, for generic HID gamepads) is available without
+      any NuGet package. 19041 = Windows 10 2004.
+    -->
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <!-- Required by the [LibraryImport] source generator (Native/XInput.cs). -->
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+
+    <!-- WPF for the config overlay, WinForms for the tray NotifyIcon -->
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+
+    <!--
+      High-DPI awareness is declared here (NOT in app.manifest). Setting
+      dpiAware/dpiAwareness in the manifest while UseWindowsForms is enabled
+      trips CSC warning WFO0003 and conflicts with WinForms' own high-DPI
+      bootstrap. PerMonitorV2 gives crisp overlay rendering on laptop displays.
+    -->
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+
+    <!-- Entry point is the WPF-generated Main on App (ApplicationDefinition). -->
+
+    <AssemblyName>MyFreeBikeControlApp</AssemblyName>
+    <RootNamespace>MyFreeBikeControlApp</RootNamespace>
+    <Version>1.0.0</Version>
+    <Product>OpenBikeControl Gamepad Bridge</Product>
+    <Company>MyFreeBikeControlApp</Company>
+
+    <!-- Zero external NuGet packages: everything ships in the .NET SDK. -->
+    <RestorePackagesWithLockFile>false</RestorePackagesWithLockFile>
+
+    <!-- Single-file / trimming knobs left off; publish profiles in release.yml. -->
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Hit-region map is read at runtime from the assembly (US-203). -->
+    <EmbeddedResource Include="Assets\GamepadLayout.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Artwork rendered via pack:// URI in the config window (US-201). -->
+    <Resource Include="Assets\GamepadLayout.png" />
+    <!-- Tray icons swapped between idle/active states (US-303). -->
+    <Resource Include="Assets\tray-idle.ico" />
+    <Resource Include="Assets\tray-active.ico" />
+  </ItemGroup>
+
+  <!-- The application icon shown in Explorer / Alt-Tab. -->
+  <PropertyGroup>
+    <ApplicationIcon>Assets\tray-active.ico</ApplicationIcon>
+  </PropertyGroup>
+
+</Project>

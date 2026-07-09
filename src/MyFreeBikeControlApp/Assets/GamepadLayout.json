@@ -1,0 +1,26 @@
+{
+  "imageWidth": 1000,
+  "imageHeight": 692,
+  "regions": [
+    { "id": "LeftTrigger",  "kind": "Trigger", "button": "LeftTrigger",  "physical": "LeftTrigger",  "label": "L2", "x": 0.160, "y": 0.130, "width": 0.140, "height": 0.055 },
+    { "id": "LeftShoulder", "kind": "Button",  "button": "LeftShoulder", "physical": "LeftShoulder", "label": "L1", "x": 0.160, "y": 0.190, "width": 0.140, "height": 0.055 },
+    { "id": "RightTrigger", "kind": "Trigger", "button": "RightTrigger", "physical": "RightTrigger", "label": "R2", "x": 0.700, "y": 0.130, "width": 0.140, "height": 0.055 },
+    { "id": "RightShoulder","kind": "Button",  "button": "RightShoulder","physical": "RightShoulder","label": "R1", "x": 0.700, "y": 0.190, "width": 0.140, "height": 0.055 },
+
+    { "id": "Y", "kind": "Button", "button": "Y", "physical": "Y", "label": "Y", "x": 0.775, "y": 0.329, "width": 0.050, "height": 0.070 },
+    { "id": "X", "kind": "Button", "button": "X", "physical": "X", "label": "X", "x": 0.733, "y": 0.386, "width": 0.050, "height": 0.070 },
+    { "id": "B", "kind": "Button", "button": "B", "physical": "B", "label": "B", "x": 0.820, "y": 0.386, "width": 0.050, "height": 0.070 },
+    { "id": "A", "kind": "Button", "button": "A", "physical": "A", "label": "A", "x": 0.775, "y": 0.444, "width": 0.050, "height": 0.070 },
+
+    { "id": "DPadUp",    "kind": "DPad", "button": "DPadUp",    "physical": "DPadUp",    "label": "D-Up",    "x": 0.298, "y": 0.487, "width": 0.050, "height": 0.060 },
+    { "id": "DPadDown",  "kind": "DPad", "button": "DPadDown",  "physical": "DPadDown",  "label": "D-Down",  "x": 0.298, "y": 0.617, "width": 0.050, "height": 0.060 },
+    { "id": "DPadLeft",  "kind": "DPad", "button": "DPadLeft",  "physical": "DPadLeft",  "label": "D-Left",  "x": 0.253, "y": 0.553, "width": 0.050, "height": 0.060 },
+    { "id": "DPadRight", "kind": "DPad", "button": "DPadRight", "physical": "DPadRight", "label": "D-Right", "x": 0.343, "y": 0.553, "width": 0.050, "height": 0.060 },
+
+    { "id": "Start", "kind": "Button", "button": "Start", "physical": "Start", "label": "Start",  "x": 0.475, "y": 0.396, "width": 0.050, "height": 0.060 },
+    { "id": "Back",  "kind": "Button", "button": "Back",  "physical": "Back",  "label": "Select", "x": 0.475, "y": 0.475, "width": 0.050, "height": 0.060 },
+
+    { "id": "LeftStick",  "kind": "Stick", "button": "None", "physical": "LeftStick",  "label": "L-Stick", "x": 0.165, "y": 0.331, "width": 0.100, "height": 0.140 },
+    { "id": "RightStick", "kind": "Stick", "button": "None", "physical": "RightStick", "label": "R-Stick", "x": 0.630, "y": 0.508, "width": 0.100, "height": 0.140 }
+  ]
+}

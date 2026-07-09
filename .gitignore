@@ -1,0 +1,26 @@
+# Build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+publish/
+artifacts/
+
+# Rider / VS
+.vs/
+.idea/
+*.user
+*.suo
+
+# Test results
+[Tt]est[Rr]esult*/
+*.trx
+
+# Runtime user data (documented at %AppData%/MyFreeBikeControlApp)
+config.json
+crash.log
+
+# OS
+Thumbs.db
+.DS_Store
